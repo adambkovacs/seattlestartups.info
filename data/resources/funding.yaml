@@ -378,3 +378,22 @@ resources:
     industries:
       - "tech"
       - "cleantech"
+  - name: "Startup Credits by Investor"
+    description: "Check whether startup programs list Seattle backers such as AI2 Incubator and Madrona."
+    organization: "Creditable"
+    website: "https://creditable.vc/startup-credits-by-investor"
+    cost: "Free"
+    eligibility: "Founders in Greater Seattle and elsewhere. Each provider sets eligibility for its benefits."
+    city: "Online"
+    counties:
+      - "King"
+      - "Snohomish"
+      - "Pierce"
+      - "Kitsap"
+      - "Thurston"
+    categories:
+      - "Funding"
+    audiences: []
+    featured: false
+    industries:
+      - "tech"
